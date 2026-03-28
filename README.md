@@ -16,15 +16,13 @@
 </div>
 <div align="center">
   
-[![GitLab](https://img.shields.io/badge/GitLab--blue?style=social&labelColor=white&logo=gitlab&logoSize=auto&link=https%3A%2F%2Fgitlab.com%2Fnidexingg)](https://gitlab.com/nidexingg)
-[![WeChat](https://img.shields.io/badge/WeChat%20%E5%BE%AE%E4%BF%A1--blue?style=social&labelColor=white&logo=wechat&logoSize=auto&link=https%3A%2F%2Fu.wechat.com%2FkDcnagXT_h-CqivmpasjGpg%3Fs%3D1)](https://u.wechat.com/kDcnagXT_h-CqivmpasjGpg?s=1)
-[![Telegram](https://img.shields.io/badge/Telegram--blue?style=social&labelColor=white&logo=telegram&logoSize=auto&link=t.me%2Fhchchndr)](https://t.me/hchchndr)
-[![Bluesky](https://img.shields.io/badge/Bluesky--blue?style=social&labelColor=white&logo=bluesky&logoSize=auto&link=https%3A%2F%2Fbsky.app%2Fprofile%2Fnidexingg.com)](https://bsky.app/profile/nidexingg.com)
-[![Twitter](https://img.shields.io/badge/Twitter--blue?style=social&labelColor=white&logo=x&logoSize=auto&link=x.com%2Fnidexingg)](https://x.com/nidexingg)
-[![Mastodon](https://img.shields.io/badge/Mastodon--blue?style=social&labelColor=white&logo=mastodon&logoSize=auto&link=https%3A%2F%2Fmastodon.social%2F%40nidexingg)](https://mastodon.social/@nidexingg)
+[![Telegram](https://img.shields.io/badge/Telegram--blue?style=social&labelColor=white&logo=telegram&logoSize=auto)](https://go.nidexingg.com/tg)
+[![Bluesky](https://img.shields.io/badge/Bluesky--blue?style=social&labelColor=white&logo=bluesky&logoSize=auto)](https://go.nidexingg.com/bsky)
+[![Twitter](https://img.shields.io/badge/Twitter--blue?style=social&labelColor=white&logo=x&logoSize=auto)](https://go.nidexingg.com/x)
+[![Mastodon](https://img.shields.io/badge/Mastodon--blue?style=social&labelColor=white&logo=mastodon&logoSize=auto)](https://go.nidexingg.com/mstdn)
 </div>
 <div align="center">
-  <h3>Experience of Languages and Tools:</h3>
+  <h3>📦 What's in the box:</h3>
   <p>Front-end technologies:</p>
   <p>
     <a href="https://skillicons.dev">
@@ -34,13 +32,13 @@
   <p>Back-end, DB & Cloud technologies:</p>
   <p>
     <a href="https://skillicons.dev">
-      <img src="https://skillicons.dev/icons?i=nodejs,expressjs,mongodb,postgresql,supabase,docker" />
+      <img src="https://skillicons.dev/icons?i=nodejs,expressjs,nestjs,bun,elysia,mongodb,postgresql,supabase,docker" />
     </a>
   </p>
-  <p>UX/UI Design tools and other short-term experiences:</p>
+  <p>Programming Language:</p>
   <p>
     <a href="https://skillicons.dev">
-      <img src="https://skillicons.dev/icons?i=photoshop,figma,xd,unity,python,cpp" />
+      <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,swift,matlab" />
     </a>
   </p>
   <p>Operating Systems:</p>
