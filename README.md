@@ -12,7 +12,17 @@
   ![Audiences](https://komarev.com/ghpvc/?username=nidexingg&style=flat&labelolor=05122A&color=05122A)
 </div>
 <div align="center">
-  <h3>Social networks:</h3>
+  <h3>🛠️ Maintaining:</h3>
+  
+  [Xinggo WARP](https://xinggo.org)
+  
+  [Nidexingg Miniapp](https://app.nidexingg.com)
+  
+  [NideDraw: An Excalidraw client](https://draw.nidexingg.com)
+</div>
+<div align="center">
+<div align="center">
+  <h3>🕸️ Social networks:</h3>
 </div>
 <div align="center">
   
@@ -38,7 +48,7 @@
   <p>Programming Language:</p>
   <p>
     <a href="https://skillicons.dev">
-      <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,swift,matlab" />
+      <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,rust" />
     </a>
   </p>
   <p>Operating Systems:</p>
@@ -47,8 +57,6 @@
       <img src="https://skillicons.dev/icons?i=apple,windows,ubuntu,mint,kali" />
     </a>
   </p>
-
-  ![GitHub Graph](https://github-readme-activity-graph.vercel.app/graph?username=nidexingg&theme=rogue)
 
 </div>
 
