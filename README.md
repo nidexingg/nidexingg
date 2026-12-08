@@ -18,7 +18,7 @@
   
   [Nidexingg Miniapp](https://app.nidexingg.com)
   
-  [NideDraw: An Excalidraw client on steroids](https://draw.nidexingg.com)
+  [NideDraw: A "Free" Excalidraw client on steroids built with Svelte](https://draw.nidexingg.com)
 </div>
 <div align="center">
 <div align="center">
