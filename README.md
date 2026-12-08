@@ -18,7 +18,7 @@
   
   [Nidexingg Miniapp](https://app.nidexingg.com)
   
-  [NideDraw: An Excalidraw client](https://draw.nidexingg.com)
+  [NideDraw: An Excalidraw client on steroids](https://draw.nidexingg.com)
 </div>
 <div align="center">
 <div align="center">
